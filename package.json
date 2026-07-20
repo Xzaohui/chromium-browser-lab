@@ -1,0 +1,26 @@
+{
+  "name": "chromium-browser-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An Arc and Zen inspired Chromium browser prototype built with Electron.",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check src/main/main.js && node --check src/main/preload.js && node --check src/renderer/chrome.js"
+  },
+  "keywords": [
+    "browser",
+    "chromium",
+    "electron",
+    "spaces",
+    "split-view"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "^43.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
